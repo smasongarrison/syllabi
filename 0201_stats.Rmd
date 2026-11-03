@@ -79,7 +79,7 @@ topic <- c(
   "Ethics and Reproducibility", # Week 15
   "Special Topics", # Week 16
   "Putting it all together", # Week 16
-  "Finals" # Week 17
+  "Review for Finals" # Week 17
 )
 
 #topic=topicvanderbilt 
@@ -95,6 +95,7 @@ exams<-c(6,12,16)
 assignments<-c(8,15)
 #assignments[1]<-c(9)
 classschedule$milestones[exams] <- "Exam"
+classschedule$milestones[16] <- "Final Exam (TBD)"
 classschedule$milestones[assignments] <- "Assignment"
 
 ```
@@ -124,7 +125,7 @@ There will be 14 multiple-choice reading quizzes (effectively these are weekly).
 
 ### Exams {.unnumbered}
 
-There will be `r num_exams` in-person exams. The best `r num_counted_exams` out of `r num_exams` exam grades will be used to determine your total exam grade. You can drop 1 of the exams for any reason.
+There will be `r num_exams` in-person exams. The best `r num_counted_exams` out of `r num_exams` exam grades will be used to determine your total exam grade. You can drop 1 of the exams for any reason. The final exam will be given during finals week.  [Final Exam Schedule](https://prod.wp.cdn.aws.wfu.edu/sites/120/2026/05/26-27-Final-Exam-Schedule.pdf)
 
 #### Exams Dates {.unnumbered}
 
@@ -132,7 +133,7 @@ There will be `r num_exams` in-person exams. The best `r num_counted_exams` out 
 
 -   Exam 2: Friday, `r advdate(first_day, exams[2], weekday_due="f")`
 
--   Exam 3: During Finals, `r advdate(first_day, exams[3], weekday_due="f")`
+-   Exam 3: During Finals Week. See Official list of Final Exam Dates for the exact date and time.
 
 ### Short Assignments {.unnumbered}
 

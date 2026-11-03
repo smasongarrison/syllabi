@@ -57,7 +57,7 @@ There will be 14 multiple-choice reading quizzes (effectively these are weekly).
 
 ### Exams {.unnumbered}
 
-There will be 3 in-person exams. The best 2 out of 3 exam grades will be used to determine your total exam grade. You can drop 1 of the exams for any reason.
+There will be 3 in-person exams. The best 2 out of 3 exam grades will be used to determine your total exam grade. You can drop 1 of the exams for any reason. The final exam will be given during finals week.  [Final Exam Schedule](https://prod.wp.cdn.aws.wfu.edu/sites/120/2026/05/26-27-Final-Exam-Schedule.pdf)
 
 #### Exams Dates {.unnumbered}
 
@@ -65,7 +65,7 @@ There will be 3 in-person exams. The best 2 out of 3 exam grades will be used to
 
 -   Exam 2: Friday, 11/13
 
--   Exam 3: During Finals, 12/11
+-   Exam 3: During Finals Week. See Official list of Final Exam Dates for the exact date and time.
 
 ### Short Assignments {.unnumbered}
 
@@ -94,8 +94,8 @@ There will be multiple engagement activities in this course. These activities wi
 
 
 ```{=html}
-<div class="datatables html-widget html-fill-item" id="htmlwidget-e9c52e6fb88b6d32462c" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-e9c52e6fb88b6d32462c">{"x":{"filter":"none","vertical":false,"data":[[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],["08/24","08/31","09/07","09/14","09/21","09/28","10/05","10/12","10/19","10/26","11/02","11/09","11/16","11/23","11/30","12/07"],["What are Research Methods?","Getting Ready to Do Statistical Analysis","Describing Data with R","Univariate Distributions","Bivariate Distributions","Probability Theory","Binomials and Other Sampling Distributions","Hypothesis Testing","T-Tests","F-Tests and ANOVA","Causal Inference","Experimental Designs","Ethics and Reproducibility","Special Topics","Putting it all together","Finals"],["Week 01, 08/24 - 08/28","Week 02, 08/31 - 09/04","Week 03, 09/07 - 09/11","Week 04, 09/14 - 09/18","Week 05, 09/21 - 09/25","Week 06, 09/28 - 10/02","Week 07, 10/05 - 10/09","Week 08, 10/12 - 10/16","Week 09, 10/19 - 10/23","Week 10, 10/26 - 10/30","Week 11, 11/02 - 11/06","Week 12, 11/09 - 11/13","Week 13, 11/16 - 11/20","Week 14, 11/23 - 11/27","Week 15, 11/30 - 12/04","Week 16, 12/07 - 12/11"],[null,null,null,null,null,"Exam",null,"Assignment",null,null,null,"Exam",null,null,"Assignment","Exam"]],"container":"<table class=\"cell-border stripe\">\n  <thead>\n    <tr>\n      <th>module<\/th>\n      <th>start<\/th>\n      <th>topic<\/th>\n      <th>week<\/th>\n      <th>milestones<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"autoWidth":false,"bInfo":false,"paging":false,"columnDefs":[{"className":"dt-right","targets":0},{"name":"module","targets":0},{"name":"start","targets":1},{"name":"topic","targets":2},{"name":"week","targets":3},{"name":"milestones","targets":4}],"order":[],"orderClasses":false},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
+<div class="datatables html-widget html-fill-item" id="htmlwidget-ff0e6231e4c8b9db3aef" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-ff0e6231e4c8b9db3aef">{"x":{"filter":"none","vertical":false,"data":[[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],["08/24","08/31","09/07","09/14","09/21","09/28","10/05","10/12","10/19","10/26","11/02","11/09","11/16","11/23","11/30","12/07"],["What are Research Methods?","Getting Ready to Do Statistical Analysis","Describing Data with R","Univariate Distributions","Bivariate Distributions","Probability Theory","Binomials and Other Sampling Distributions","Hypothesis Testing","T-Tests","F-Tests and ANOVA","Causal Inference","Experimental Designs","Ethics and Reproducibility","Special Topics","Putting it all together","Review for Finals"],["Week 01, 08/24 - 08/28","Week 02, 08/31 - 09/04","Week 03, 09/07 - 09/11","Week 04, 09/14 - 09/18","Week 05, 09/21 - 09/25","Week 06, 09/28 - 10/02","Week 07, 10/05 - 10/09","Week 08, 10/12 - 10/16","Week 09, 10/19 - 10/23","Week 10, 10/26 - 10/30","Week 11, 11/02 - 11/06","Week 12, 11/09 - 11/13","Week 13, 11/16 - 11/20","Week 14, 11/23 - 11/27","Week 15, 11/30 - 12/04","Week 16, 12/07 - 12/11"],[null,null,null,null,null,"Exam",null,"Assignment",null,null,null,"Exam",null,null,"Assignment","Final Exam (TBD)"]],"container":"<table class=\"cell-border stripe\">\n  <thead>\n    <tr>\n      <th>module<\/th>\n      <th>start<\/th>\n      <th>topic<\/th>\n      <th>week<\/th>\n      <th>milestones<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"autoWidth":false,"bInfo":false,"paging":false,"columnDefs":[{"className":"dt-right","targets":0},{"name":"module","targets":0},{"name":"start","targets":1},{"name":"topic","targets":2},{"name":"week","targets":3},{"name":"milestones","targets":4}],"order":[],"orderClasses":false},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
 ```
 
 ```{=html}
@@ -203,7 +203,7 @@ Schedule
 - Thursday: Addressing Statistical Questions in R
 
 
-##  Week 16, 12/07 - 12/11 : Finals 
+##  Week 16, 12/07 - 12/11 : Review for Finals 
 
 - Tuesday: Addressing Statistical Questions in R
 - Thursday: Last Day of Class 
