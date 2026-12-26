@@ -61,6 +61,10 @@ classschedule <- create_classschedule(
   exams_name = "Contract",
   assignments_name = "Presentation"
 )
+
+if (exists("Early_checkin_week") && !is.na(Early_checkin_week)) {
+  classschedule$milestones[Early_checkin_week] <- "Early individual check-in"
+}
 ```
 
 
