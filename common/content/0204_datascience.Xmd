@@ -172,7 +172,7 @@ classschedule %>%
     class = "cell-border stripe",
     # filter = list(position = 'top'),
     options = list(
-      pageLength = nrow(classschedule$module),
+      pageLength = nrow(classschedule),
       autoWidth = FALSE,
       bInfo = FALSE,
       paging = FALSE
