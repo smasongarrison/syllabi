@@ -64,8 +64,8 @@ This experiential course requires active engagement. There will be few lectures 
 
 ### Reflection and Summary{-}
 
-You will write a final contract summary and reflection in addition to the final portfolio. 
- 
+You will write a final contract summary and reflection in addition to the final portfolio.
+
   - The contract summary must list and link to each deliverable, identify completion dates, explain which work fulfills which contract requirements, and provide evidence of consistent work across the semester.
   - The grade reflection must explain the grade the student believes they earned based on the approved contract, the work completed, and the evidence provided in the summary. Because the highest available contract grade is an A-, students who believe they have earned an A must explain what work was exceptional enough to justify an upward adjustment beyond the contracted grade.
   - The reflection must also discuss what the student learned throughout the semester, including how their understanding, skills, work habits, or goals developed through the course.
@@ -97,7 +97,7 @@ To fulfill any grade contract a student must do the following, which should none
 
 - Meet with me synchronously during office hours or another scheduled time at least once around midterm, roughly between weeks 3 and 4, to ensure you are on track to meet your contract requirements, discuss any questions or concerns you have about the course or your progress, and decide on any necessary contract amendments.
 
-- Revise contractual assignments as necessary until both you and I consider them "Satisfactory."
+- Revise contractual assignments in a timely fashion as necessary until both you and I consider them "Satisfactory."
 
 - Complete a final grade reflection and contract self-assessment, submitting it to me by 5pm on the last day of class.
 
@@ -167,10 +167,23 @@ To contract for a "P" or Pass in this course, you agree to:
 
 ## Tentative Module Release Schedule {-}
 
+
+**Class meetings:** Tuesdays and Thursdays, 9:30–10:45 a.m.
+
 Note that I'll be using your contracts to guide my tinkering.
 
 
-```{=html}
-<div class="datatables html-widget html-fill-item" id="htmlwidget-0e0d27a730cc7429e5b1" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-0e0d27a730cc7429e5b1">{"x":{"filter":"none","vertical":false,"data":[[1,2,3,4,5,6,7],["01/13","01/20","01/27","02/03","02/10","02/17","02/24"],["What is Data Science and Meet the Toolkit","Data and Visualization","Welcome to the Tidyverse","Data types and Data Transformations","Effective data visualization","Scientific Communication and confounding","Functions and Automation"],["Week 01, 01/13 - 01/17","Week 02, 01/20 - 01/24","Week 03, 01/27 - 01/31","Week 04, 02/03 - 02/07","Week 05, 02/10 - 02/14","Week 06, 02/17 - 02/21","Week 07, 02/24 - 02/28"],[null,"Contract",null,null,null,null,"Presentation"]],"container":"<table class=\"cell-border stripe\">\n  <thead>\n    <tr>\n      <th>module<\/th>\n      <th>start<\/th>\n      <th>topic<\/th>\n      <th>week<\/th>\n      <th>milestones<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"autoWidth":false,"bInfo":false,"paging":false,"columnDefs":[{"className":"dt-right","targets":0},{"name":"module","targets":0},{"name":"start","targets":1},{"name":"topic","targets":2},{"name":"week","targets":3},{"name":"milestones","targets":4}],"order":[],"orderClasses":false},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
-```
+\begin{tabular}{rllll}
+\toprule
+module & start & topic & week & milestones\\
+\midrule
+1 & 01/13 & What is Data Science and Meet the Toolkit & Week 01, 01/13 - 01/17 & NA\\
+2 & 01/20 & Data and Visualization & Week 02, 01/20 - 01/24 & Contract\\
+3 & 01/27 & Welcome to the Tidyverse & Week 03, 01/27 - 01/31 & NA\\
+4 & 02/03 & Data types and Data Transformations & Week 04, 02/03 - 02/07 & Middle check-in\\
+5 & 02/10 & Effective data visualization & Week 05, 02/10 - 02/14 & NA\\
+\addlinespace
+6 & 02/17 & Scientific Communication and confounding & Week 06, 02/17 - 02/21 & NA\\
+7 & 02/24 & Functions and Automation & Week 07, 02/24 - 02/28 & Reflection\\
+\bottomrule
+\end{tabular}

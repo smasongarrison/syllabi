@@ -27,22 +27,38 @@ This curve can only help your grade.
 
 The full table is provided below:
 
+\begin{table}
 
-Table: (\#tab:unnamed-chunk-5)Full Table
-
-|Letter | Cutoff|
-|:------|------:|
-|A      |   0.95|
-|A-     |   0.90|
-|B+     |   0.87|
-|B      |   0.84|
-|B-     |   0.80|
-|C+     |   0.77|
-|C      |   0.74|
-|C-     |   0.70|
-|D+     |   0.67|
-|D      |   0.64|
-|D-     |   0.60|
+\caption{(\#tab:unnamed-chunk-5)Full Table}
+\centering
+\begin{tabular}[t]{l|r}
+\hline
+Letter & Cutoff\\
+\hline
+A & 0.95\\
+\hline
+A- & 0.90\\
+\hline
+B+ & 0.87\\
+\hline
+B & 0.84\\
+\hline
+B- & 0.80\\
+\hline
+C+ & 0.77\\
+\hline
+C & 0.74\\
+\hline
+C- & 0.70\\
+\hline
+D+ & 0.67\\
+\hline
+D & 0.64\\
+\hline
+D- & 0.60\\
+\hline
+\end{tabular}
+\end{table}
 
 ### Curve Projections    {-}
 
@@ -93,10 +109,31 @@ There will be multiple engagement activities in this course. These activities wi
 ## Schedule {.unnumbered}
 
 
-```{=html}
-<div class="datatables html-widget html-fill-item" id="htmlwidget-ff0e6231e4c8b9db3aef" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-ff0e6231e4c8b9db3aef">{"x":{"filter":"none","vertical":false,"data":[[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],["08/24","08/31","09/07","09/14","09/21","09/28","10/05","10/12","10/19","10/26","11/02","11/09","11/16","11/23","11/30","12/07"],["What are Research Methods?","Getting Ready to Do Statistical Analysis","Describing Data with R","Univariate Distributions","Bivariate Distributions","Probability Theory","Binomials and Other Sampling Distributions","Hypothesis Testing","T-Tests","F-Tests and ANOVA","Causal Inference","Experimental Designs","Ethics and Reproducibility","Special Topics","Putting it all together","Review for Finals"],["Week 01, 08/24 - 08/28","Week 02, 08/31 - 09/04","Week 03, 09/07 - 09/11","Week 04, 09/14 - 09/18","Week 05, 09/21 - 09/25","Week 06, 09/28 - 10/02","Week 07, 10/05 - 10/09","Week 08, 10/12 - 10/16","Week 09, 10/19 - 10/23","Week 10, 10/26 - 10/30","Week 11, 11/02 - 11/06","Week 12, 11/09 - 11/13","Week 13, 11/16 - 11/20","Week 14, 11/23 - 11/27","Week 15, 11/30 - 12/04","Week 16, 12/07 - 12/11"],[null,null,null,null,null,"Exam",null,"Assignment",null,null,null,"Exam",null,null,"Assignment","Final Exam (TBD)"]],"container":"<table class=\"cell-border stripe\">\n  <thead>\n    <tr>\n      <th>module<\/th>\n      <th>start<\/th>\n      <th>topic<\/th>\n      <th>week<\/th>\n      <th>milestones<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"autoWidth":false,"bInfo":false,"paging":false,"columnDefs":[{"className":"dt-right","targets":0},{"name":"module","targets":0},{"name":"start","targets":1},{"name":"topic","targets":2},{"name":"week","targets":3},{"name":"milestones","targets":4}],"order":[],"orderClasses":false},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
-```
+\begin{longtable}{ccp{3in}ll}
+\toprule
+module & start & topic & week & milestones\\
+\midrule
+1 & 08/24 & What are Research Methods? & Week 01, 08/24 - 08/28 & NA\\
+2 & 08/31 & Getting Ready to Do Statistical Analysis & Week 02, 08/31 - 09/04 & NA\\
+3 & 09/07 & Describing Data with R & Week 03, 09/07 - 09/11 & NA\\
+4 & 09/14 & Univariate Distributions & Week 04, 09/14 - 09/18 & NA\\
+5 & 09/21 & Bivariate Distributions & Week 05, 09/21 - 09/25 & NA\\
+\addlinespace
+6 & 09/28 & Probability Theory & Week 06, 09/28 - 10/02 & Exam\\
+7 & 10/05 & Binomials and Other Sampling Distributions & Week 07, 10/05 - 10/09 & NA\\
+8 & 10/12 & Hypothesis Testing & Week 08, 10/12 - 10/16 & Assignment\\
+9 & 10/19 & T-Tests & Week 09, 10/19 - 10/23 & NA\\
+10 & 10/26 & F-Tests and ANOVA & Week 10, 10/26 - 10/30 & NA\\
+\addlinespace
+11 & 11/02 & Causal Inference & Week 11, 11/02 - 11/06 & NA\\
+12 & 11/09 & Experimental Designs & Week 12, 11/09 - 11/13 & Exam\\
+13 & 11/16 & Ethics and Reproducibility & Week 13, 11/16 - 11/20 & NA\\
+14 & 11/23 & Special Topics & Week 14, 11/23 - 11/27 & NA\\
+15 & 11/30 & Putting it all together & Week 15, 11/30 - 12/04 & Assignment\\
+\addlinespace
+16 & 12/07 & Review for Finals & Week 16, 12/07 - 12/11 & Final Exam (TBD)\\
+\bottomrule
+\end{longtable}
 
 ```{=html}
 <!---
