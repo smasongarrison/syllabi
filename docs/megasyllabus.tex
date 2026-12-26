@@ -137,6 +137,10 @@
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
 \hypersetup{
   pdftitle={Prof.~Mason's Syllabi},
   pdfauthor={S. Mason Garrison},
@@ -145,7 +149,7 @@
 
 \title{Prof.~Mason's Syllabi}
 \author{S. Mason Garrison}
-\date{2026-05-17}
+\date{2026-12-26}
 
 \begin{document}
 \maketitle
@@ -270,17 +274,17 @@ This version of the syllabus was built with:
 
 \begin{verbatim}
 ##  setting  value
-##  version  R version 4.6.0 (2026-04-24 ucrt)
-##  os       Windows 11 x64 (build 26220)
+##  version  R version 4.6.2 (2026-10-29 ucrt)
+##  os       Windows 11 x64 (build 26320)
 ##  system   x86_64, mingw32
 ##  ui       RTerm
 ##  language (EN)
 ##  collate  English_United States.utf8
 ##  ctype    English_United States.utf8
 ##  tz       America/New_York
-##  date     2026-05-17
-##  pandoc   3.8.3 @ C:/Program Files/RStudio/resources/app/bin/quarto/bin/tools/ (via rmarkdown)
-##  quarto   NA @ C:\\PROGRA~1\\RStudio\\RESOUR~1\\app\\bin\\quarto\\bin\\quarto.exe
+##  date     2026-12-26
+##  pandoc   3.10 @ C:/Program Files/RStudio/resources/app/bin/quarto/bin/tools/ (via rmarkdown)
+##  quarto   1.10.19 @ C:\\PROGRA~1\\RStudio\\RESOUR~1\\app\\bin\\quarto\\bin\\quarto.exe
 \end{verbatim}
 
 Along with these packages:
@@ -289,206 +293,209 @@ Along with these packages:
 \toprule
   & package & loadedversion & date & source\\
 \midrule
-askpass & askpass & NA & 2024-10-04 & CRAN (R 4.6.0)\\
-assertthat & assertthat & NA & 2019-03-21 & CRAN (R 4.6.0)\\
-backports & backports & NA & 2026-04-03 & CRAN (R 4.6.0)\\
-base64enc & base64enc & NA & 2026-02-02 & CRAN (R 4.6.0)\\
-bigD & bigD & NA & 2025-04-03 & CRAN (R 4.6.0)\\
+askpass & askpass & NA & 2024-10-04 & CRAN (R 4.6.1)\\
+backports & backports & NA & 2026-04-03 & CRAN (R 4.6.1)\\
+base64enc & base64enc & NA & 2026-02-02 & CRAN (R 4.6.1)\\
+bigD & bigD & NA & 2025-04-03 & CRAN (R 4.6.1)\\
+bit & bit & NA & 2025-03-06 & CRAN (R 4.6.1)\\
 \addlinespace
-bit & bit & NA & 2025-03-06 & CRAN (R 4.6.0)\\
-bit64 & bit64 & NA & 2026-04-21 & CRAN (R 4.6.0)\\
-bitops & bitops & NA & 2024-10-03 & CRAN (R 4.6.0)\\
-blob & blob & NA & 2026-01-14 & CRAN (R 4.6.0)\\
-bookdown & bookdown & 0.46 & 2025-12-05 & CRAN (R 4.6.0)\\
+bit64 & bit64 & NA & 2026-09-01 & CRAN (R 4.6.1)\\
+bitops & bitops & NA & 2026-07-30 & CRAN (R 4.6.1)\\
+blob & blob & NA & 2026-01-14 & CRAN (R 4.6.1)\\
+bookdown & bookdown & 0.48 & 2026-08-28 & CRAN (R 4.6.2)\\
+brew & brew & NA & 2023-12-16 & CRAN (R 4.6.1)\\
 \addlinespace
-brew & brew & NA & 2023-12-16 & CRAN (R 4.6.0)\\
-brio & brio & NA & 2024-04-24 & CRAN (R 4.6.0)\\
-broom & broom & NA & 2026-05-14 & CRAN (R 4.6.0)\\
-bslib & bslib & NA & 2026-05-16 & CRAN (R 4.6.0)\\
-cachem & cachem & 1.1.0 & 2024-05-16 & CRAN (R 4.6.0)\\
+brio & brio & NA & 2024-04-24 & CRAN (R 4.6.1)\\
+broom & broom & NA & 2026-05-14 & CRAN (R 4.6.1)\\
+bslib & bslib & NA & 2026-08-04 & CRAN (R 4.6.1)\\
+cachem & cachem & 1.1.0 & 2024-05-16 & CRAN (R 4.6.1)\\
+callr & callr & NA & 2026-06-05 & CRAN (R 4.6.1)\\
 \addlinespace
-callr & callr & NA & 2024-03-25 & CRAN (R 4.6.0)\\
-cellranger & cellranger & NA & 2016-07-27 & CRAN (R 4.6.0)\\
-cli & cli & 3.6.6 & 2026-04-09 & CRAN (R 4.6.0)\\
-clipr & clipr & NA & 2022-02-22 & CRAN (R 4.6.0)\\
-commonmark & commonmark & NA & 2025-07-07 & CRAN (R 4.6.0)\\
+carrier & carrier & NA & 2026-10-28 & CRAN (R 4.6.2)\\
+cellranger & cellranger & NA & 2016-07-27 & CRAN (R 4.6.1)\\
+cli & cli & 3.6.6 & 2026-04-09 & CRAN (R 4.6.1)\\
+clipr & clipr & NA & 2026-05-25 & CRAN (R 4.6.1)\\
+commonmark & commonmark & NA & 2025-07-07 & CRAN (R 4.6.1)\\
 \addlinespace
-conflicted & conflicted & NA & 2023-02-01 & CRAN (R 4.6.0)\\
-cpp11 & cpp11 & NA & 2026-05-06 & CRAN (R 4.6.0)\\
-crayon & crayon & NA & 2024-06-20 & CRAN (R 4.6.0)\\
-credentials & credentials & NA & 2025-09-12 & CRAN (R 4.6.0)\\
-crosstalk & crosstalk & NA & 2025-08-26 & CRAN (R 4.6.0)\\
+conflicted & conflicted & NA & 2026-12-16 & CRAN (R 4.6.2)\\
+cpp11 & cpp11 & NA & 2026-05-06 & CRAN (R 4.6.1)\\
+crayon & crayon & NA & 2024-06-20 & CRAN (R 4.6.1)\\
+credentials & credentials & NA & 2025-09-12 & CRAN (R 4.6.1)\\
+crosstalk & crosstalk & NA & 2025-08-26 & CRAN (R 4.6.1)\\
 \addlinespace
-curl & curl & NA & 2026-04-22 & CRAN (R 4.6.0)\\
-data.table & data.table & NA & 2026-05-06 & CRAN (R 4.6.0)\\
-DBI & DBI & NA & 2026-02-25 & CRAN (R 4.6.0)\\
-dbplyr & dbplyr & NA & 2026-02-13 & CRAN (R 4.6.0)\\
-desc & desc & NA & 2023-12-10 & CRAN (R 4.6.0)\\
+curl & curl & NA & 2026-12-11 & CRAN (R 4.6.2)\\
+data.table & data.table & NA & 2026-08-24 & CRAN (R 4.6.1)\\
+DBI & DBI & NA & 2026-11-30 & CRAN (R 4.6.2)\\
+dbplyr & dbplyr & NA & 2026-12-15 & CRAN (R 4.6.2)\\
+desc & desc & NA & 2023-12-10 & CRAN (R 4.6.1)\\
 \addlinespace
-devtools & devtools & 2.5.2 & 2026-04-30 & CRAN (R 4.6.0)\\
-dichromat & dichromat & 2.0-0.1 & 2022-05-02 & CRAN (R 4.6.0)\\
-diffobj & diffobj & NA & 2025-04-21 & CRAN (R 4.6.0)\\
-digest & digest & 0.6.39 & 2025-11-19 & CRAN (R 4.6.0)\\
-downlit & downlit & NA & 2025-11-14 & CRAN (R 4.6.0)\\
+devtools & devtools & 2.5.2 & 2026-04-30 & CRAN (R 4.6.1)\\
+dichromat & dichromat & NA & NA & NA\\
+diffobj & diffobj & NA & 2026-11-10 & CRAN (R 4.6.2)\\
+digest & digest & 0.6.39 & 2025-11-19 & CRAN (R 4.6.1)\\
+downlit & downlit & NA & 2025-11-14 & CRAN (R 4.6.1)\\
 \addlinespace
-dplyr & dplyr & 1.2.1 & 2026-04-03 & CRAN (R 4.6.0)\\
-DT & DT & NA & 2025-09-02 & CRAN (R 4.6.0)\\
-dtplyr & dtplyr & NA & 2026-02-11 & CRAN (R 4.6.0)\\
-ellipsis & ellipsis & 0.3.3 & 2026-04-04 & CRAN (R 4.6.0)\\
-evaluate & evaluate & 1.0.5 & 2025-08-27 & CRAN (R 4.6.0)\\
+dplyr & dplyr & 1.2.1 & 2026-04-03 & CRAN (R 4.6.1)\\
+DT & DT & NA & 2025-09-02 & CRAN (R 4.6.1)\\
+dtplyr & dtplyr & NA & 2026-02-11 & CRAN (R 4.6.1)\\
+ellipsis & ellipsis & 0.3.3 & 2026-04-04 & CRAN (R 4.6.1)\\
+evaluate & evaluate & 1.0.5 & 2025-08-27 & CRAN (R 4.6.1)\\
 \addlinespace
-fansi & fansi & NA & 2025-11-19 & CRAN (R 4.6.0)\\
-farver & farver & 2.1.2 & 2024-05-13 & CRAN (R 4.6.0)\\
-fastmap & fastmap & 1.2.0 & 2024-05-15 & CRAN (R 4.5.0)\\
-fontawesome & fontawesome & NA & 2024-11-16 & CRAN (R 4.6.0)\\
-forcats & forcats & 1.0.1 & 2025-09-25 & CRAN (R 4.6.0)\\
+fansi & fansi & NA & 2025-11-19 & CRAN (R 4.6.1)\\
+farver & farver & 2.1.2 & 2024-05-13 & CRAN (R 4.6.1)\\
+fastmap & fastmap & 1.2.0 & 2024-05-15 & CRAN (R 4.6.1)\\
+fontawesome & fontawesome & NA & 2024-11-16 & CRAN (R 4.6.1)\\
+forcats & forcats & 1.0.1 & 2025-09-25 & CRAN (R 4.6.1)\\
 \addlinespace
-fs & fs & 2.1.0 & 2026-04-18 & CRAN (R 4.6.0)\\
-gapminder & gapminder & NA & 2025-06-12 & CRAN (R 4.6.0)\\
-gargle & gargle & NA & 2026-01-29 & CRAN (R 4.6.0)\\
-gender & gender & NA & 2021-10-13 & CRAN (R 4.6.0)\\
-genderdata & genderdata & NA & 2026-05-08 & Github (lmullen/genderdata@df16017149a8adb9a75a2dcf734007cab12dd5da)\\
+fs & fs & 2.1.0 & 2026-04-18 & CRAN (R 4.6.1)\\
+gapminder & gapminder & NA & NA & NA\\
+gargle & gargle & NA & 2026-10-28 & CRAN (R 4.6.2)\\
+gender & gender & NA & NA & NA\\
+genderdata & genderdata & NA & NA & NA\\
 \addlinespace
-generics & generics & 0.1.4 & 2025-05-09 & CRAN (R 4.6.0)\\
-geonames & geonames & NA & 2019-02-19 & CRAN (R 4.6.0)\\
-gert & gert & NA & 2026-01-11 & CRAN (R 4.6.0)\\
-ggplot2 & ggplot2 & 4.0.3 & 2026-04-22 & CRAN (R 4.6.0)\\
-gh & gh & NA & 2025-05-26 & CRAN (R 4.6.0)\\
+generics & generics & 0.1.4 & 2025-05-09 & CRAN (R 4.6.1)\\
+geonames & geonames & NA & NA & NA\\
+gert & gert & NA & 2026-10-14 & CRAN (R 4.6.1)\\
+ggplot2 & ggplot2 & 4.0.5 & 2026-12-03 & CRAN (R 4.6.2)\\
+gh & gh & NA & 2026-07-20 & CRAN (R 4.6.1)\\
 \addlinespace
-gitcreds & gitcreds & NA & 2022-09-08 & CRAN (R 4.6.0)\\
-glue & glue & 1.8.1 & 2026-04-17 & CRAN (R 4.6.0)\\
-googledrive & googledrive & NA & 2025-09-10 & CRAN (R 4.6.0)\\
-googlesheets4 & googlesheets4 & NA & 2025-09-03 & CRAN (R 4.6.0)\\
-gridExtra & gridExtra & NA & 2017-09-09 & CRAN (R 4.6.0)\\
+gitcreds & gitcreds & NA & 2022-09-08 & CRAN (R 4.6.1)\\
+glue & glue & 1.8.1 & 2026-04-17 & CRAN (R 4.6.1)\\
+googledrive & googledrive & NA & 2026-10-29 & CRAN (R 4.6.2)\\
+googlesheets4 & googlesheets4 & NA & 2026-10-29 & CRAN (R 4.6.2)\\
+gridExtra & gridExtra & NA & 2026-06-25 & CRAN (R 4.6.1)\\
 \addlinespace
-gt & gt & NA & 2026-01-22 & CRAN (R 4.6.0)\\
-gtable & gtable & 0.3.6 & 2024-10-25 & CRAN (R 4.6.0)\\
-haven & haven & NA & 2025-05-30 & CRAN (R 4.6.0)\\
-highr & highr & NA & 2026-03-06 & CRAN (R 4.6.0)\\
-hms & hms & 1.1.4 & 2025-10-17 & CRAN (R 4.6.0)\\
+gt & gt & NA & 2026-10-15 & CRAN (R 4.6.1)\\
+gtable & gtable & 0.3.6 & 2024-10-25 & CRAN (R 4.6.1)\\
+haven & haven & NA & 2026-12-19 & CRAN (R 4.6.2)\\
+highr & highr & NA & 2026-03-06 & CRAN (R 4.6.1)\\
+hms & hms & 1.1.4 & 2025-10-17 & CRAN (R 4.6.1)\\
 \addlinespace
-htmltools & htmltools & 0.5.9 & 2025-12-04 & CRAN (R 4.6.0)\\
-htmlwidgets & htmlwidgets & NA & 2023-12-06 & CRAN (R 4.6.0)\\
-httpuv & httpuv & NA & 2026-03-18 & CRAN (R 4.6.0)\\
-httr & httr & NA & 2026-02-13 & CRAN (R 4.6.0)\\
-httr2 & httr2 & NA & 2025-12-08 & CRAN (R 4.6.0)\\
+htmltools & htmltools & 0.5.9 & 2025-12-04 & CRAN (R 4.6.1)\\
+htmlwidgets & htmlwidgets & NA & 2023-12-06 & CRAN (R 4.6.1)\\
+httpuv & httpuv & NA & 2026-03-18 & CRAN (R 4.6.1)\\
+httr & httr & NA & 2026-09-01 & CRAN (R 4.6.1)\\
+httr2 & httr2 & NA & 2026-07-13 & CRAN (R 4.6.1)\\
 \addlinespace
-ids & ids & NA & 2017-05-31 & CRAN (R 4.6.0)\\
-ini & ini & NA & 2018-05-20 & CRAN (R 4.6.0)\\
-isoband & isoband & NA & 2025-12-07 & CRAN (R 4.6.0)\\
-jquerylib & jquerylib & NA & 2021-04-26 & CRAN (R 4.6.0)\\
-jsonlite & jsonlite & NA & 2025-03-27 & CRAN (R 4.6.0)\\
+ids & ids & NA & 2017-05-31 & CRAN (R 4.6.1)\\
+ini & ini & NA & 2018-05-20 & CRAN (R 4.6.1)\\
+isoband & isoband & NA & 2025-12-07 & CRAN (R 4.6.1)\\
+jquerylib & jquerylib & NA & 2021-04-26 & CRAN (R 4.6.1)\\
+jsonlite & jsonlite & NA & 2026-12-22 & CRAN (R 4.6.2)\\
 \addlinespace
-juicyjuice & juicyjuice & NA & 2022-11-10 & CRAN (R 4.6.0)\\
-knitr & knitr & 1.51 & 2025-12-20 & CRAN (R 4.6.0)\\
-labeling & labeling & NA & 2023-08-29 & CRAN (R 4.6.0)\\
-later & later & NA & 2026-03-05 & CRAN (R 4.6.0)\\
-lazyeval & lazyeval & NA & 2026-04-04 & CRAN (R 4.6.0)\\
+juicyjuice & juicyjuice & NA & 2022-11-10 & CRAN (R 4.6.1)\\
+knitr & knitr & 1.53 & 2026-12-23 & CRAN (R 4.6.2)\\
+labeling & labeling & NA & 2023-08-29 & CRAN (R 4.6.1)\\
+later & later & NA & 2026-03-05 & CRAN (R 4.6.1)\\
+lazyeval & lazyeval & NA & 2026-04-04 & CRAN (R 4.6.1)\\
 \addlinespace
-lifecycle & lifecycle & 1.0.5 & 2026-01-08 & CRAN (R 4.6.0)\\
-litedown & litedown & NA & 2025-12-18 & CRAN (R 4.6.0)\\
-lubridate & lubridate & 1.9.5 & 2026-02-04 & CRAN (R 4.6.0)\\
-magrittr & magrittr & 2.0.5 & 2026-04-04 & CRAN (R 4.6.0)\\
-markdown & markdown & NA & 2025-03-23 & CRAN (R 4.6.0)\\
+lifecycle & lifecycle & 1.0.5 & 2026-01-08 & CRAN (R 4.6.1)\\
+litedown & litedown & NA & 2026-12-19 & CRAN (R 4.6.2)\\
+lobstr & lobstr & NA & 2026-09-01 & CRAN (R 4.6.2)\\
+lubridate & lubridate & 1.9.5 & 2026-02-04 & CRAN (R 4.6.1)\\
+magrittr & magrittr & 2.0.5 & 2026-04-04 & CRAN (R 4.6.1)\\
 \addlinespace
-memoise & memoise & 2.0.1 & 2021-11-26 & CRAN (R 4.6.0)\\
-mime & mime & NA & 2025-03-17 & CRAN (R 4.6.0)\\
-miniUI & miniUI & NA & 2025-04-17 & CRAN (R 4.6.0)\\
-modelr & modelr & NA & 2023-03-22 & CRAN (R 4.6.0)\\
-openssl & openssl & NA & 2026-05-14 & CRAN (R 4.6.0)\\
+markdown & markdown & NA & 2026-10-27 & CRAN (R 4.6.1)\\
+memoise & memoise & 2.0.1 & 2021-11-26 & CRAN (R 4.6.1)\\
+mime & mime & NA & 2025-03-17 & CRAN (R 4.6.1)\\
+miniUI & miniUI & NA & 2025-04-17 & CRAN (R 4.6.1)\\
+mirai & mirai & NA & 2026-11-02 & CRAN (R 4.6.2)\\
 \addlinespace
-otel & otel & 0.2.0 & 2025-08-29 & CRAN (R 4.6.0)\\
-pak & pak & NA & 2026-04-27 & CRAN (R 4.6.0)\\
-pillar & pillar & 1.11.1 & 2025-09-17 & CRAN (R 4.6.0)\\
-pkgbuild & pkgbuild & 1.4.8 & 2025-05-26 & CRAN (R 4.6.0)\\
-pkgconfig & pkgconfig & 2.0.3 & 2019-09-22 & CRAN (R 4.6.0)\\
+modelr & modelr & NA & 2023-03-22 & CRAN (R 4.6.1)\\
+nanonext & nanonext & NA & 2026-10-30 & CRAN (R 4.6.2)\\
+openssl & openssl & NA & 2026-12-07 & CRAN (R 4.6.2)\\
+otel & otel & 0.3.0 & 2026-11-07 & CRAN (R 4.6.2)\\
+pak & pak & NA & 2026-11-07 & CRAN (R 4.6.2)\\
 \addlinespace
-pkgdown & pkgdown & NA & 2025-11-06 & CRAN (R 4.6.0)\\
-pkgload & pkgload & 1.5.2 & 2026-04-22 & CRAN (R 4.6.0)\\
-praise & praise & NA & 2015-08-11 & CRAN (R 4.6.0)\\
-prettyunits & prettyunits & NA & 2023-09-24 & CRAN (R 4.6.0)\\
-processx & processx & NA & 2026-04-22 & CRAN (R 4.6.0)\\
+pillar & pillar & 1.11.1 & 2025-09-17 & CRAN (R 4.6.1)\\
+pkgbuild & pkgbuild & 1.4.8 & 2025-05-26 & CRAN (R 4.6.1)\\
+pkgconfig & pkgconfig & 2.0.3 & 2019-09-22 & CRAN (R 4.6.1)\\
+pkgdown & pkgdown & NA & 2026-07-07 & CRAN (R 4.6.1)\\
+pkgload & pkgload & 1.5.3 & 2026-06-15 & CRAN (R 4.6.1)\\
 \addlinespace
-profvis & profvis & NA & 2024-09-20 & CRAN (R 4.6.0)\\
-progress & progress & NA & 2023-12-06 & CRAN (R 4.6.0)\\
-promises & promises & NA & 2025-11-01 & CRAN (R 4.6.0)\\
-ps & ps & NA & 2026-04-20 & CRAN (R 4.6.0)\\
-purrr & purrr & 1.2.2 & 2026-04-10 & CRAN (R 4.6.0)\\
+praise & praise & NA & 2015-08-11 & CRAN (R 4.6.1)\\
+prettyunits & prettyunits & NA & 2023-09-24 & CRAN (R 4.6.1)\\
+processx & processx & NA & 2026-11-19 & CRAN (R 4.6.2)\\
+profvis & profvis & NA & 2024-09-20 & CRAN (R 4.6.1)\\
+progress & progress & NA & 2023-12-06 & CRAN (R 4.6.1)\\
 \addlinespace
-R6 & R6 & 2.6.1 & 2025-02-15 & CRAN (R 4.6.0)\\
-ragg & ragg & NA & 2026-03-23 & CRAN (R 4.6.0)\\
-rappdirs & rappdirs & NA & 2026-01-17 & CRAN (R 4.6.0)\\
-rcmdcheck & rcmdcheck & NA & 2021-09-27 & CRAN (R 4.6.0)\\
-RColorBrewer & RColorBrewer & 1.1-3 & 2022-04-03 & CRAN (R 4.6.0)\\
+promises & promises & NA & 2025-11-01 & CRAN (R 4.6.1)\\
+ps & ps & NA & 2026-04-20 & CRAN (R 4.6.1)\\
+purrr & purrr & 1.3.0 & 2026-12-15 & CRAN (R 4.6.2)\\
+R6 & R6 & 2.6.1 & 2025-02-15 & CRAN (R 4.6.1)\\
+ragg & ragg & NA & 2026-12-09 & CRAN (R 4.6.2)\\
 \addlinespace
-Rcpp & Rcpp & NA & 2026-04-24 & CRAN (R 4.6.0)\\
-reactable & reactable & NA & 2025-12-01 & CRAN (R 4.6.0)\\
-reactR & reactR & NA & 2024-09-14 & CRAN (R 4.6.0)\\
-readr & readr & 2.2.0 & 2026-02-19 & CRAN (R 4.6.0)\\
-readxl & readxl & NA & 2026-05-16 & CRAN (R 4.6.0)\\
+rappdirs & rappdirs & NA & 2026-01-17 & CRAN (R 4.6.1)\\
+rcmdcheck & rcmdcheck & NA & 2021-09-27 & CRAN (R 4.6.1)\\
+RColorBrewer & RColorBrewer & 1.1-3 & 2022-04-03 & CRAN (R 4.6.1)\\
+Rcpp & Rcpp & NA & 2026-07-05 & CRAN (R 4.6.1)\\
+rdtools & rdtools & NA & 2026-07-16 & CRAN (R 4.6.1)\\
 \addlinespace
-rebird & rebird & NA & 2021-09-20 & CRAN (R 4.6.0)\\
-rematch & rematch & NA & 2023-08-30 & CRAN (R 4.6.0)\\
-rematch2 & rematch2 & NA & 2020-05-01 & CRAN (R 4.6.0)\\
-remotes & remotes & NA & 2024-03-17 & CRAN (R 4.6.0)\\
-reprex & reprex & NA & 2024-07-06 & CRAN (R 4.6.0)\\
+reactable & reactable & NA & 2025-12-01 & CRAN (R 4.6.1)\\
+reactR & reactR & NA & 2024-09-14 & CRAN (R 4.6.1)\\
+readr & readr & 2.2.0 & 2026-02-19 & CRAN (R 4.6.1)\\
+readxl & readxl & NA & 2026-10-17 & CRAN (R 4.6.1)\\
+rebird & rebird & NA & NA & NA\\
 \addlinespace
-rjson & rjson & NA & 2024-09-16 & CRAN (R 4.6.0)\\
-rlang & rlang & 1.2.0 & 2026-04-06 & CRAN (R 4.6.0)\\
-rmarkdown & rmarkdown & 2.31 & 2026-03-26 & CRAN (R 4.6.0)\\
-roxygen2 & roxygen2 & NA & 2026-05-01 & CRAN (R 4.6.0)\\
+rematch & rematch & NA & 2023-08-30 & CRAN (R 4.6.1)\\
+rematch2 & rematch2 & NA & 2020-05-01 & CRAN (R 4.6.1)\\
+reprex & reprex & NA & 2024-07-06 & CRAN (R 4.6.1)\\
+rlang & rlang & 1.3.0 & 2026-07-05 & CRAN (R 4.6.1)\\
+rmarkdown & rmarkdown & 2.33 & 2026-12-22 & CRAN (R 4.6.2)\\
+\addlinespace
+roxygen2 & roxygen2 & NA & 2026-12-01 & CRAN (R 4.6.2)\\
 rplos & rplos & NA & NA & NA\\
+rprojroot & rprojroot & NA & 2026-12-15 & CRAN (R 4.6.2)\\
+rstudioapi & rstudioapi & 0.19.0 & 2026-06-11 & CRAN (R 4.6.1)\\
+rversions & rversions & NA & 2025-10-09 & CRAN (R 4.6.1)\\
 \addlinespace
-rprojroot & rprojroot & NA & 2025-08-26 & CRAN (R 4.6.0)\\
-rstudioapi & rstudioapi & 0.18.0 & 2026-01-16 & CRAN (R 4.6.0)\\
-rversions & rversions & NA & 2025-10-09 & CRAN (R 4.6.0)\\
-rvest & rvest & NA & 2025-08-29 & CRAN (R 4.6.0)\\
-S7 & S7 & 0.2.2 & 2026-04-22 & CRAN (R 4.6.0)\\
+rvest & rvest & NA & 2026-12-15 & CRAN (R 4.6.2)\\
+S7 & S7 & 1.0.1 & 2026-12-04 & CRAN (R 4.6.2)\\
+sass & sass & NA & 2026-11-20 & CRAN (R 4.6.2)\\
+scales & scales & 1.4.0 & 2025-04-24 & CRAN (R 4.6.1)\\
+selectr & selectr & NA & 2026-11-26 & CRAN (R 4.6.2)\\
 \addlinespace
-sass & sass & NA & 2025-04-11 & CRAN (R 4.6.0)\\
-scales & scales & 1.4.0 & 2025-04-24 & CRAN (R 4.6.0)\\
-selectr & selectr & NA & 2025-12-17 & CRAN (R 4.6.0)\\
-sessioninfo & sessioninfo & 1.2.3 & 2025-02-05 & CRAN (R 4.6.0)\\
-shiny & shiny & NA & 2026-02-20 & CRAN (R 4.6.0)\\
+sessioninfo & sessioninfo & 1.2.4 & 2026-06-04 & CRAN (R 4.6.1)\\
+shiny & shiny & NA & 2026-12-16 & CRAN (R 4.6.2)\\
+sourcetools & sourcetools & NA & 2026-03-28 & CRAN (R 4.6.1)\\
+stringi & stringi & 1.8.9 & 2026-08-04 & CRAN (R 4.6.1)\\
+stringr & stringr & 1.6.0 & 2025-11-04 & CRAN (R 4.6.1)\\
 \addlinespace
-sourcetools & sourcetools & NA & 2026-03-28 & CRAN (R 4.6.0)\\
-stringi & stringi & 1.8.7 & 2025-03-27 & CRAN (R 4.6.0)\\
-stringr & stringr & 1.6.0 & 2025-11-04 & CRAN (R 4.6.0)\\
-sys & sys & NA & 2024-10-04 & CRAN (R 4.6.0)\\
-systemfonts & systemfonts & NA & 2026-03-05 & CRAN (R 4.6.0)\\
+sys & sys & NA & 2024-10-04 & CRAN (R 4.6.1)\\
+systemfonts & systemfonts & NA & 2026-12-10 & CRAN (R 4.6.2)\\
+testthat & testthat & NA & 2026-01-11 & CRAN (R 4.6.1)\\
+textshaping & textshaping & NA & 2026-11-20 & CRAN (R 4.6.2)\\
+tibble & tibble & 3.3.1 & 2026-01-11 & CRAN (R 4.6.1)\\
 \addlinespace
-testthat & testthat & NA & 2026-01-11 & CRAN (R 4.6.0)\\
-textshaping & textshaping & NA & 2026-03-06 & CRAN (R 4.6.0)\\
-tibble & tibble & 3.3.1 & 2026-01-11 & CRAN (R 4.6.0)\\
-tidyr & tidyr & 1.3.2 & 2025-12-19 & CRAN (R 4.6.0)\\
-tidyselect & tidyselect & 1.2.1 & 2024-03-11 & CRAN (R 4.6.0)\\
+tidyr & tidyr & 1.3.2 & 2025-12-19 & CRAN (R 4.6.1)\\
+tidyselect & tidyselect & 1.2.1 & 2024-03-11 & CRAN (R 4.6.1)\\
+tidyverse & tidyverse & 2.0.0 & 2023-02-22 & CRAN (R 4.6.1)\\
+timechange & timechange & 0.4.0 & 2026-01-29 & CRAN (R 4.6.1)\\
+tinytex & tinytex & NA & 2026-11-25 & CRAN (R 4.6.2)\\
 \addlinespace
-tidyverse & tidyverse & 2.0.0 & 2023-02-22 & CRAN (R 4.6.0)\\
-timechange & timechange & 0.4.0 & 2026-01-29 & CRAN (R 4.6.0)\\
-tinytex & tinytex & 0.59 & 2026-03-28 & CRAN (R 4.6.0)\\
-tzdb & tzdb & 0.5.0 & 2025-03-15 & CRAN (R 4.6.0)\\
-urlchecker & urlchecker & NA & 2021-11-30 & CRAN (R 4.6.0)\\
+tzdb & tzdb & 0.5.0 & 2025-03-15 & CRAN (R 4.6.1)\\
+urlchecker & urlchecker & NA & 2026-07-08 & CRAN (R 4.6.1)\\
+usethis & usethis & 3.2.2 & 2026-09-10 & CRAN (R 4.6.1)\\
+utf8 & utf8 & NA & 2025-06-08 & CRAN (R 4.6.1)\\
+uuid & uuid & NA & 2026-01-23 & CRAN (R 4.6.1)\\
 \addlinespace
-usethis & usethis & 3.2.1 & 2025-09-06 & CRAN (R 4.6.0)\\
-utf8 & utf8 & NA & 2025-06-08 & CRAN (R 4.6.0)\\
-uuid & uuid & NA & 2026-01-23 & CRAN (R 4.6.0)\\
-V8 & V8 & NA & 2026-04-21 & CRAN (R 4.6.0)\\
-vctrs & vctrs & 0.7.3 & 2026-04-11 & CRAN (R 4.6.0)\\
+V8 & V8 & NA & 2026-11-20 & CRAN (R 4.6.2)\\
+vctrs & vctrs & 0.7.4 & 2026-12-10 & CRAN (R 4.6.2)\\
+viridis & viridis & NA & 2024-01-29 & CRAN (R 4.6.1)\\
+viridisLite & viridisLite & NA & 2026-02-04 & CRAN (R 4.6.1)\\
+vroom & vroom & NA & 2026-03-31 & CRAN (R 4.6.1)\\
 \addlinespace
-viridis & viridis & NA & 2024-01-29 & CRAN (R 4.6.0)\\
-viridisLite & viridisLite & NA & 2026-02-04 & CRAN (R 4.6.0)\\
-vroom & vroom & NA & 2026-03-31 & CRAN (R 4.6.0)\\
-waldo & waldo & NA & 2025-07-11 & CRAN (R 4.6.0)\\
-whisker & whisker & NA & 2022-12-05 & CRAN (R 4.6.0)\\
+waldo & waldo & NA & 2025-07-11 & CRAN (R 4.6.1)\\
+watcher & watcher & NA & 2026-12-03 & CRAN (R 4.6.2)\\
+whisker & whisker & NA & 2022-12-05 & CRAN (R 4.6.1)\\
+withr & withr & 3.0.3 & 2026-06-19 & CRAN (R 4.6.1)\\
+xfun & xfun & 0.64 & 2026-12-17 & CRAN (R 4.6.2)\\
 \addlinespace
-withr & withr & 3.0.2 & 2024-10-28 & CRAN (R 4.6.0)\\
-xfun & xfun & 0.57 & 2026-03-20 & CRAN (R 4.6.0)\\
-xml2 & xml2 & NA & 2026-01-17 & CRAN (R 4.6.0)\\
-xopen & xopen & NA & 2024-04-25 & CRAN (R 4.6.0)\\
-xtable & xtable & NA & 2026-02-22 & CRAN (R 4.6.0)\\
-\addlinespace
-yaml & yaml & 2.3.12 & 2025-12-10 & CRAN (R 4.6.0)\\
-zip & zip & NA & 2025-05-13 & CRAN (R 4.6.0)\\
+xml2 & xml2 & NA & 2026-06-22 & CRAN (R 4.6.1)\\
+xopen & xopen & NA & 2024-04-25 & CRAN (R 4.6.1)\\
+xtable & xtable & NA & 2026-02-22 & CRAN (R 4.6.1)\\
+yaml & yaml & 2.3.12 & 2025-12-10 & CRAN (R 4.6.1)\\
+zip & zip & NA & 2026-08-04 & CRAN (R 4.6.1)\\
 \bottomrule
 \end{tabular}
 
@@ -501,9 +508,9 @@ The R session information when compiling this book is shown below:
 \end{Shaded}
 
 \begin{verbatim}
-## R version 4.6.0 (2026-04-24 ucrt)
+## R version 4.6.2 (2026-10-29 ucrt)
 ## Platform: x86_64-w64-mingw32/x64
-## Running under: Windows 11 x64 (build 26220)
+## Running under: Windows 11 x64 (build 26320)
 ## 
 ## Matrix products: default
 ##   LAPACK version 3.12.1
@@ -523,12 +530,12 @@ The R session information when compiling this book is shown below:
 ## 
 ## other attached packages:
 ##  [1] lubridate_1.9.5 forcats_1.0.1   stringr_1.6.0   dplyr_1.2.1    
-##  [5] purrr_1.2.2     readr_2.2.0     tidyr_1.3.2     tibble_3.3.1   
-##  [9] ggplot2_4.0.3   tidyverse_2.0.0
+##  [5] purrr_1.3.0     readr_2.2.0     tidyr_1.3.2     tibble_3.3.1   
+##  [9] ggplot2_4.0.5   tidyverse_2.0.0
 ## 
 ## loaded via a namespace (and not attached):
-## [1] bookdown_0.46   shiny_1.13.0    tools_4.6.0     miniUI_0.1.2   
-## [5] knitr_1.51      htmltools_0.5.9 rmarkdown_2.31
+## [1] bookdown_0.48   shiny_1.16.1    tools_4.6.2     miniUI_0.1.2   
+## [5] knitr_1.53      htmltools_0.5.9 rmarkdown_2.33
 \end{verbatim}
 
 \part*{Syllabi}\label{part-syllabi}
@@ -890,6 +897,8 @@ This course is designed to help students develop the conceptual background and p
 
 Morling, (5th Edition) Research Methods in Psychology \url{https://seagull.wwnorton.com/researchpsych5}
 
+Hartnett, (1st Edition) Psychological Statistics for Everyone \url{https://seagull.wwnorton.com/statistics}
+
 \section*{Course Assignments}\label{course-assignments}
 
 
@@ -951,18 +960,18 @@ There will be 14 multiple-choice reading quizzes (effectively these are weekly).
 \subsection*{Exams}\label{exams}
 
 
-There will be 3 exams. The best 2 out of 3 exam grades will be used to determine your total exam grade. You can drop 1 of the exams for any reason.
+There will be 3 in-person exams. The best 2 out of 3 exam grades will be used to determine your total exam grade. You can drop 1 of the exams for any reason. The final exam will be given during finals week. \href{https://prod.wp.cdn.aws.wfu.edu/sites/120/2026/05/26-27-Final-Exam-Schedule.pdf}{Final Exam Schedule}
 
 \subsubsection*{Exams Dates}\label{exams-dates}
 
 
 \begin{itemize}
 \item
-  Exam 1: Friday, 10/03
+  Exam 1: Friday, 10/02
 \item
-  Exam 2: Friday, 11/14
+  Exam 2: Friday, 11/13
 \item
-  Exam 3: During Finals, 12/12
+  Exam 3: During Finals Week. See Official list of Final Exam Dates for the exact date and time.
 \end{itemize}
 
 \subsection*{Short Assignments}\label{short-assignments}
@@ -977,9 +986,9 @@ The best 1 out of 2 short assignments will be used to determine your total short
 
 \begin{itemize}
 \item
-  Assignment 1: Friday, 10/17: Qualitative Critique 1
+  Assignment 1: Friday, 10/16: Qualitative Critique 1
 \item
-  Assignment 2: Friday, 12/05: Qualitative Critique 2
+  Assignment 2: Friday, 12/04: Qualitative Critique 2
 \end{itemize}
 
 \section*{Engagement Activities}\label{engagement-activities}
@@ -1009,25 +1018,25 @@ There will be multiple engagement activities in this course. These activities wi
 \toprule
 module & start & topic & week & milestones\\
 \midrule
-1 & 08/25 & What are Research Methods? & Week 01, 08/25 - 08/29 & NA\\
-2 & 09/01 & Getting Ready to Do Statistical Analysis & Week 02, 09/01 - 09/05 & NA\\
-3 & 09/08 & Describing Data with R & Week 03, 09/08 - 09/12 & NA\\
-4 & 09/15 & Univariate Distributions & Week 04, 09/15 - 09/19 & NA\\
-5 & 09/22 & Bivariate Distributions & Week 05, 09/22 - 09/26 & NA\\
+1 & 08/24 & What are Research Methods? & Week 01, 08/24 - 08/28 & NA\\
+2 & 08/31 & Getting Ready to Do Statistical Analysis & Week 02, 08/31 - 09/04 & NA\\
+3 & 09/07 & Describing Data with R & Week 03, 09/07 - 09/11 & NA\\
+4 & 09/14 & Univariate Distributions & Week 04, 09/14 - 09/18 & NA\\
+5 & 09/21 & Bivariate Distributions & Week 05, 09/21 - 09/25 & NA\\
 \addlinespace
-6 & 09/29 & Probability Theory & Week 06, 09/29 - 10/03 & Exam\\
-7 & 10/06 & Binomials and Other Sampling Distributions & Week 07, 10/06 - 10/10 & NA\\
-8 & 10/13 & Hypothesis Testing & Week 08, 10/13 - 10/17 & Assignment\\
-9 & 10/20 & T-Tests & Week 09, 10/20 - 10/24 & NA\\
-10 & 10/27 & F-Tests and ANOVA & Week 10, 10/27 - 10/31 & NA\\
+6 & 09/28 & Probability Theory & Week 06, 09/28 - 10/02 & Exam\\
+7 & 10/05 & Binomials and Other Sampling Distributions & Week 07, 10/05 - 10/09 & NA\\
+8 & 10/12 & Hypothesis Testing & Week 08, 10/12 - 10/16 & Assignment\\
+9 & 10/19 & T-Tests & Week 09, 10/19 - 10/23 & NA\\
+10 & 10/26 & F-Tests and ANOVA & Week 10, 10/26 - 10/30 & NA\\
 \addlinespace
-11 & 11/03 & Causal Inference & Week 11, 11/03 - 11/07 & NA\\
-12 & 11/10 & Experimental Designs & Week 12, 11/10 - 11/14 & Exam\\
-13 & 11/17 & Ethics and Reproducibility & Week 13, 11/17 - 11/21 & NA\\
-14 & 11/24 & Special Topics & Week 14, 11/24 - 11/28 & NA\\
-15 & 12/01 & Putting it all together & Week 15, 12/01 - 12/05 & Assignment\\
+11 & 11/02 & Causal Inference & Week 11, 11/02 - 11/06 & NA\\
+12 & 11/09 & Experimental Designs & Week 12, 11/09 - 11/13 & Exam\\
+13 & 11/16 & Ethics and Reproducibility & Week 13, 11/16 - 11/20 & NA\\
+14 & 11/23 & Special Topics & Week 14, 11/23 - 11/27 & NA\\
+15 & 11/30 & Putting it all together & Week 15, 11/30 - 12/04 & Assignment\\
 \addlinespace
-16 & 12/08 & Finals & Week 16, 12/08 - 12/12 & Exam\\
+16 & 12/07 & Review for Finals & Week 16, 12/07 - 12/11 & Final Exam (TBD)\\
 \bottomrule
 \end{longtable}
 
@@ -1358,7 +1367,7 @@ To fulfill any grade contract a student must do the following, which should none
 \item
   Meet with me synchronously during office hours or another scheduled time at least once around midterm, roughly between weeks 3 and 4, to ensure you are on track to meet your contract requirements, discuss any questions or concerns you have about the course or your progress, and decide on any necessary contract amendments.
 \item
-  Revise contractual assignments as necessary until both you and I consider them ``Satisfactory.''
+  Revise contractual assignments in a timely fashion as necessary until both you and I consider them ``Satisfactory.''
 \item
   Complete a final grade reflection and contract self-assessment, submitting it to me by 5pm on the last day of class.
 \end{itemize}
@@ -1441,6 +1450,8 @@ To contract for a ``P'' or Pass in this course, you agree to:
 \section*{Tentative Module Release Schedule}\label{tentative-module-release-schedule}
 
 
+\textbf{Class meetings:} Tuesdays and Thursdays, 9:30--10:45 a.m.
+
 Note that I'll be using your contracts to guide my tinkering.
 
 \begin{tabular}{rllll}
@@ -1450,11 +1461,11 @@ module & start & topic & week & milestones\\
 1 & 01/13 & What is Data Science and Meet the Toolkit & Week 01, 01/13 - 01/17 & NA\\
 2 & 01/20 & Data and Visualization & Week 02, 01/20 - 01/24 & Contract\\
 3 & 01/27 & Welcome to the Tidyverse & Week 03, 01/27 - 01/31 & NA\\
-4 & 02/03 & Data types and Data Transformations & Week 04, 02/03 - 02/07 & NA\\
+4 & 02/03 & Data types and Data Transformations & Week 04, 02/03 - 02/07 & Middle check-in\\
 5 & 02/10 & Effective data visualization & Week 05, 02/10 - 02/14 & NA\\
 \addlinespace
 6 & 02/17 & Scientific Communication and confounding & Week 06, 02/17 - 02/21 & NA\\
-7 & 02/24 & Functions and Automation & Week 07, 02/24 - 02/28 & Presentation\\
+7 & 02/24 & Functions and Automation & Week 07, 02/24 - 02/28 & Reflection\\
 \bottomrule
 \end{tabular}
 
@@ -1921,7 +1932,7 @@ You will write a final contract summary and reflection in addition to the final 
 \section*{Grading Policy}\label{grading-policy-5}
 
 
-In this course, you will determine the grade you receive by fulfilling a contract you will submit for my approval by 01/23 (a.k.a the end of the 2nd week of class).
+In this course, you will determine the grade you receive by fulfilling a contract you will submit for my approval by 01/22 (a.k.a the end of the 2nd week of class).
 
 Your written contract will detail:
 
@@ -1949,9 +1960,17 @@ To fulfill any grade contract a student must do the following, which should none
 \item
   Communicate with me in a timely way if you are unable to follow the calendar in your approved contract. Communication does not automatically amend the contract, but it allows us to discuss whether an adjustment is needed.
 \item
-  Meet with me synchronously during office hours or another scheduled time at least once around midterm, roughly between weeks 5 and 8, to ensure you are on track to meet your contract requirements, discuss any questions or concerns you have about the course or your progress, and decide on any necessary contract amendments.
+  Meet with me synchronously during office hours or another scheduled time at least twice during the semester:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{Early-semester check-in (week 3):} Review your initial contract, discuss your goals for the course, ensure your proposed work calendar is realistic, and address any early questions or concerns.
+  \item
+    \textbf{Midsemester check-in (weeks 5 to 8):} Ensure you are on track to meet your contract requirements, discuss any questions or concerns about the course or your progress, and decide on any necessary contract amendments.
+  \end{itemize}
 \item
-  Revise contractual assignments as necessary until both you and I consider them ``Satisfactory.''
+  Revise contractual assignments in a timely fashion as necessary until both you and I consider them ``Satisfactory.''
 \item
   Complete a final grade reflection and contract self-assessment, submitting it to me by 5pm on the last day of class.
 \end{itemize}
@@ -2034,31 +2053,33 @@ To contract for a ``P'' or Pass in this course, you agree to:
 \section*{Tentative Module Release Schedule}\label{tentative-module-release-schedule-1}
 
 
+\textbf{Class meetings:} Mondays and Fridays, 9:30--10:45 a.m.
+
 Note that I'll be using your contracts to guide my tinkering.
 
 \begin{tabular}{rllll}
 \toprule
 module & start & topic & week & milestones\\
 \midrule
-1 & 01/12 & What is Data Science and Meet the Toolkit & Week 01, 01/12 - 01/16 & NA\\
-2 & 01/19 & Data and Visualization & Week 02, 01/19 - 01/23 & Contract\\
-3 & 01/26 & Welcome to the Tidyverse & Week 03, 01/26 - 01/30 & NA\\
-4 & 02/02 & Data types and Data Transformations & Week 04, 02/02 - 02/06 & NA\\
-5 & 02/09 & Effective data visualization & Week 05, 02/09 - 02/13 & NA\\
+1 & 01/11 & What is Data Science and Meet the Toolkit & Week 01, 01/11 - 01/15 & NA\\
+2 & 01/18 & Data and Visualization & Week 02, 01/18 - 01/22 & Contract\\
+3 & 01/25 & Welcome to the Tidyverse & Week 03, 01/25 - 01/29 & Early individual check-in\\
+4 & 02/01 & Data types and Data Transformations & Week 04, 02/01 - 02/05 & NA\\
+5 & 02/08 & Effective data visualization & Week 05, 02/08 - 02/12 & NA\\
 \addlinespace
-6 & 02/16 & Scientific Communication and confounding & Week 06, 02/16 - 02/20 & NA\\
-7 & 02/23 & Functions and Automation & Week 07, 02/23 - 02/27 & NA\\
-8 & 03/02 & Webscraping & Week 08, 03/02 - 03/06 & NA\\
-9 & 03/09 & Spring Break & Week 09, 03/09 - 03/13 & NA\\
-10 & 03/16 & Ethics & Week 10, 03/16 - 03/20 & NA\\
+6 & 02/15 & Scientific Communication and confounding & Week 06, 02/15 - 02/19 & NA\\
+7 & 02/22 & Functions and Automation & Week 07, 02/22 - 02/26 & NA\\
+8 & 03/01 & Webscraping & Week 08, 03/01 - 03/05 & Middle check-in\\
+9 & 03/08 & Spring Break & Week 09, 03/08 - 03/12 & NA\\
+10 & 03/15 & Ethics & Week 10, 03/15 - 03/19 & NA\\
 \addlinespace
-11 & 03/23 & Tidy Models & Week 11, 03/23 - 03/27 & NA\\
-12 & 03/30 & Overfitting and Cross validation & Week 12, 03/30 - 04/03 & NA\\
-13 & 04/06 & Quantifying uncertainty & Week 13, 04/06 - 04/10 & NA\\
-14 & 04/13 & Rshiny & Week 14, 04/13 - 04/17 & NA\\
-15 & 04/20 & Machine Learning & Week 15, 04/20 - 04/24 & NA\\
+11 & 03/22 & Tidy Models & Week 11, 03/22 - 03/26 & NA\\
+12 & 03/29 & Overfitting and Cross validation & Week 12, 03/29 - 04/02 & NA\\
+13 & 04/05 & Quantifying uncertainty & Week 13, 04/05 - 04/09 & NA\\
+14 & 04/12 & Rshiny & Week 14, 04/12 - 04/16 & NA\\
+15 & 04/19 & Machine Learning & Week 15, 04/19 - 04/23 & NA\\
 \addlinespace
-16 & 04/27 & Presentations & Week 16, 04/27 - 05/01 & Presentation\\
+16 & 04/26 & Final Week & Week 16, 04/26 - 04/30 & Reflection\\
 \bottomrule
 \end{tabular}
 
@@ -2348,7 +2369,7 @@ Troubleshooting is an essential skill. Please try basic troubleshooting to fix y
 
 \subsection{How long are the videos?}\label{how-long-are-the-videos}
 
-You can check the length of the module playlist using this website: \url{https://ytplaylist-len.herokuapp.com/}. Each module has 1 week worth of lectures.
+You can check the length of the module playlist using this website: \url{https://playlistduration.com/}. Each module has 1 week worth of lectures.
 
 \subsection{Why are there so many videos?}\label{why-are-there-so-many-videos}
 

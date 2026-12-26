@@ -7,6 +7,8 @@
 
 
 
+
+
 ## Course Description {-}
 
 Data Science for Psychologists (DS4P) introduces the principles of data science, including data wrangling, modeling, visualization, and communication. In this class, we link those principles to psychological methods and open science practices by emphasizing exploratory analyses and description, rather than confirmatory analyses and prediction. We'll work our way thru Wickham and Grolemund's R for Data Science text (http://r4ds.had.co.nz/) and develop expertise in tidyverse (https://www.tidyverse.org/). This class emphasizes replication and reproducibility. DS4P is a practical skilled-based class and should be useful to students aiming for academia as well as those interested in industry. Applications of these methods can be applied to a full range of psychological areas, including perception (e.g, eye-tracking data), neuroscience (e.g., visualizing neural networks), and individual differences (e.g., valence analysis).
@@ -63,8 +65,8 @@ This experiential course requires active engagement. There will be few lectures 
 
 ### Reflection and Summary{-}
 
-You will write a final contract summary and reflection in addition to the final portfolio. 
- 
+You will write a final contract summary and reflection in addition to the final portfolio.
+
   - The contract summary must list and link to each deliverable, identify completion dates, explain which work fulfills which contract requirements, and provide evidence of consistent work across the semester.
   - The grade reflection must explain the grade the student believes they earned based on the approved contract, the work completed, and the evidence provided in the summary. Because the highest available contract grade is an A-, students who believe they have earned an A must explain what work was exceptional enough to justify an upward adjustment beyond the contracted grade.
   - The reflection must also discuss what the student learned throughout the semester, including how their understanding, skills, work habits, or goals developed through the course.
@@ -72,7 +74,7 @@ You will write a final contract summary and reflection in addition to the final 
 ## Grading Policy  {-}
 
 
-In this course, you will determine the grade you receive by fulfilling a contract you will submit for my approval by 01/23 (a.k.a the end of the 2nd week of class).
+In this course, you will determine the grade you receive by fulfilling a contract you will submit for my approval by 01/22 (a.k.a the end of the 2nd week of class).
 
 Your written contract will detail:
 
@@ -94,9 +96,11 @@ To fulfill any grade contract a student must do the following, which should none
 
 - Communicate with me in a timely way if you are unable to follow the calendar in your approved contract. Communication does not automatically amend the contract, but it allows us to discuss whether an adjustment is needed.
 
-- Meet with me synchronously during office hours or another scheduled time at least once around midterm, roughly between weeks 5 and 8, to ensure you are on track to meet your contract requirements, discuss any questions or concerns you have about the course or your progress, and decide on any necessary contract amendments.
+- Meet with me synchronously during office hours or another scheduled time at least twice during the semester:
+    - **Early-semester check-in (week 3):** Review your initial contract, discuss your goals for the course, ensure your proposed work calendar is realistic, and address any early questions or concerns.
+    - **Midsemester check-in (weeks 5 to 8):** Ensure you are on track to meet your contract requirements, discuss any questions or concerns about the course or your progress, and decide on any necessary contract amendments.
 
-- Revise contractual assignments as necessary until both you and I consider them "Satisfactory."
+- Revise contractual assignments in a timely fashion as necessary until both you and I consider them "Satisfactory."
 
 - Complete a final grade reflection and contract self-assessment, submitting it to me by 5pm on the last day of class.
 
@@ -166,10 +170,34 @@ To contract for a "P" or Pass in this course, you agree to:
 
 ## Tentative Module Release Schedule {-}
 
+
+**Class meetings:** Mondays and Fridays, 9:30–10:45 a.m.
+
 Note that I'll be using your contracts to guide my tinkering.
 
 
-```{=html}
-<div class="datatables html-widget html-fill-item" id="htmlwidget-0671e2eef9145b52e62e" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-0671e2eef9145b52e62e">{"x":{"filter":"none","vertical":false,"data":[[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],["01/12","01/19","01/26","02/02","02/09","02/16","02/23","03/02","03/09","03/16","03/23","03/30","04/06","04/13","04/20","04/27"],["What is Data Science and Meet the Toolkit","Data and Visualization","Welcome to the Tidyverse","Data types and Data Transformations","Effective data visualization","Scientific Communication and confounding","Functions and Automation","Webscraping","Spring Break","Ethics","Tidy Models","Overfitting and Cross validation","Quantifying uncertainty","Rshiny","Machine Learning","Presentations"],["Week 01, 01/12 - 01/16","Week 02, 01/19 - 01/23","Week 03, 01/26 - 01/30","Week 04, 02/02 - 02/06","Week 05, 02/09 - 02/13","Week 06, 02/16 - 02/20","Week 07, 02/23 - 02/27","Week 08, 03/02 - 03/06","Week 09, 03/09 - 03/13","Week 10, 03/16 - 03/20","Week 11, 03/23 - 03/27","Week 12, 03/30 - 04/03","Week 13, 04/06 - 04/10","Week 14, 04/13 - 04/17","Week 15, 04/20 - 04/24","Week 16, 04/27 - 05/01"],[null,"Contract",null,null,null,null,null,null,null,null,null,null,null,null,null,"Presentation"]],"container":"<table class=\"cell-border stripe\">\n  <thead>\n    <tr>\n      <th>module<\/th>\n      <th>start<\/th>\n      <th>topic<\/th>\n      <th>week<\/th>\n      <th>milestones<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"autoWidth":false,"bInfo":false,"paging":false,"columnDefs":[{"className":"dt-right","targets":0},{"name":"module","targets":0},{"name":"start","targets":1},{"name":"topic","targets":2},{"name":"week","targets":3},{"name":"milestones","targets":4}],"order":[],"orderClasses":false},"selection":{"mode":"multiple","selected":null,"target":"row","selectable":null}},"evals":[],"jsHooks":[]}</script>
-```
+\begin{tabular}{rllll}
+\toprule
+module & start & topic & week & milestones\\
+\midrule
+1 & 01/11 & What is Data Science and Meet the Toolkit & Week 01, 01/11 - 01/15 & NA\\
+2 & 01/18 & Data and Visualization & Week 02, 01/18 - 01/22 & Contract\\
+3 & 01/25 & Welcome to the Tidyverse & Week 03, 01/25 - 01/29 & Early individual check-in\\
+4 & 02/01 & Data types and Data Transformations & Week 04, 02/01 - 02/05 & NA\\
+5 & 02/08 & Effective data visualization & Week 05, 02/08 - 02/12 & NA\\
+\addlinespace
+6 & 02/15 & Scientific Communication and confounding & Week 06, 02/15 - 02/19 & NA\\
+7 & 02/22 & Functions and Automation & Week 07, 02/22 - 02/26 & NA\\
+8 & 03/01 & Webscraping & Week 08, 03/01 - 03/05 & Middle check-in\\
+9 & 03/08 & Spring Break & Week 09, 03/08 - 03/12 & NA\\
+10 & 03/15 & Ethics & Week 10, 03/15 - 03/19 & NA\\
+\addlinespace
+11 & 03/22 & Tidy Models & Week 11, 03/22 - 03/26 & NA\\
+12 & 03/29 & Overfitting and Cross validation & Week 12, 03/29 - 04/02 & NA\\
+13 & 04/05 & Quantifying uncertainty & Week 13, 04/05 - 04/09 & NA\\
+14 & 04/12 & Rshiny & Week 14, 04/12 - 04/16 & NA\\
+15 & 04/19 & Machine Learning & Week 15, 04/19 - 04/23 & NA\\
+\addlinespace
+16 & 04/26 & Final Week & Week 16, 04/26 - 04/30 & Reflection\\
+\bottomrule
+\end{tabular}
