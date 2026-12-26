@@ -22,17 +22,30 @@ To fulfill any grade contract a student must do the following, which should none
 
 ```{r echo=FALSE, results="asis"}
 if (exists("Early_checkin_week") && !is.na(Early_checkin_week)) {
-  cat(paste0(
-    "- Meet with me individually and synchronously during week ",
-    Early_checkin_week,
-    " for an early check-in. We will review your initial contract, ensure your requirements and work calendar are realistic, discuss any questions or concerns about your progress, and agree on any necessary contract amendments. This is in addition to the midsemester check-in.\n\n"
+  cat(
+    "- Meet with me synchronously during office hours or another scheduled time at least twice during the semester:\n",
+    sprintf(
+      "    - **Early-semester check-in (week %s):** Review your initial contract, discuss your goals for the course, ensure your proposed work calendar is realistic, and address any early questions or concerns.\n",
+      Early_checkin_week
+    ),
+    sprintf(
+      "    - **Midsemester check-in (weeks %s to %s):** Ensure you are on track to meet your contract requirements, discuss any questions or concerns about the course or your progress, and decide on any necessary contract amendments.\n",
+      Midterm_checkin_min,
+      Midterm_checkin_max
+    ),
+    "\n",
+    sep = ""
+  )
+} else {
+  cat(sprintf(
+    "- Meet with me synchronously during office hours or another scheduled time at least once around midterm, roughly between weeks %s and %s, to ensure you are on track to meet your contract requirements, discuss any questions or concerns you have about the course or your progress, and decide on any necessary contract amendments.\n\n",
+    Midterm_checkin_min,
+    Midterm_checkin_max
   ))
 }
 ```
 
-- Meet with me synchronously during office hours or another scheduled time at least once around midterm, roughly between weeks `r Midterm_checkin_min` and `r Midterm_checkin_max`, to ensure you are on track to meet your contract requirements, discuss any questions or concerns you have about the course or your progress, and decide on any necessary contract amendments.
-
-- Revise contractual assignments as necessary until both you and I consider them "Satisfactory."
+- Revise contractual assignments in a timely fashion as necessary until both you and I consider them "Satisfactory."
 
 - Complete a final grade reflection and contract self-assessment, submitting it to me by 5pm on the last day of class.
 

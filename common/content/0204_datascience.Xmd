@@ -45,7 +45,7 @@ topic <- c(
   "Quantifying uncertainty",
   "Rshiny",
   "Machine Learning",
-  "Presentations",
+  "Final Week",
   "NA",
   "NA"
 )
@@ -59,12 +59,17 @@ classschedule <- create_classschedule(
   exams_week = 2,
   assignments_week = assignments_week,
   exams_name = "Contract",
-  assignments_name = "Presentation"
+  assignments_name = "Reflection"
 )
 
 if (exists("Early_checkin_week") && !is.na(Early_checkin_week)) {
   classschedule$milestones[Early_checkin_week] <- "Early individual check-in"
 }
+if (exists("Midterm_checkin_max") && !is.na(Midterm_checkin_min)) {
+  classschedule$milestones[Midterm_checkin_max] <- "Middle check-in"
+}
+
+
 ```
 
 
@@ -125,8 +130,8 @@ This experiential course requires active engagement. There will be few lectures 
 
 ### Reflection and Summary{-}
 
-You will write a final contract summary and reflection in addition to the final portfolio. 
- 
+You will write a final contract summary and reflection in addition to the final portfolio.
+
   - The contract summary must list and link to each deliverable, identify completion dates, explain which work fulfills which contract requirements, and provide evidence of consistent work across the semester.
   - The grade reflection must explain the grade the student believes they earned based on the approved contract, the work completed, and the evidence provided in the summary. Because the highest available contract grade is an A-, students who believe they have earned an A must explain what work was exceptional enough to justify an upward adjustment beyond the contracted grade.
   - The reflection must also discuss what the student learned throughout the semester, including how their understanding, skills, work habits, or goals developed through the course.
@@ -146,6 +151,13 @@ You will write a final contract summary and reflection in addition to the final 
 
 
 ## Tentative Module Release Schedule {-}
+
+
+```{r echo=FALSE, results="asis"}
+if (exists("classmeetings") && !is.na(classmeetings)) {
+  cat("**Class meetings:** ", classmeetings, "\n\n", sep = "")
+}
+```
 
 Note that I'll be using your contracts to guide my tinkering.
 

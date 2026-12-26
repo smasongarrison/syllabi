@@ -24,9 +24,12 @@ Pass_contract_port <- Pass_contract+1
 Early_checkin_week <- 3
 Midterm_checkin_min <- 5
 Midterm_checkin_max <- 8
+
+classmeetings <- "Mondays and Fridays, 9:30–10:45 a.m."
+
 ```
 
-**Class meetings:** Mondays and Fridays, 9:30–10:45 a.m.
+
 
 ```{r child = './common/content/0204_datascience.Xmd'}
 ```
